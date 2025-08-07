@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PesoMaui.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Label
+                Text="Calculadora de IMC"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1"
+                HorizontalOptions="Center" />
+
+            <Entry
+                x:Name="PesoEntry"
+                Placeholder="Digite seu peso (kg)"
+                Keyboard="Numeric"
+                HorizontalOptions="Fill" />
+
+            <Entry
+                x:Name="AlturaEntry"
+                Placeholder="Digite sua altura (m)"
+                Keyboard="Numeric"
+                HorizontalOptions="Fill" />
+
+            <Button
+                Text="Calcular IMC"
+                Clicked="Button_Clicked"
+                HorizontalOptions="Fill" />
+
+            <Label
+                x:Name="ResultadoLabel"
+                Text=""
+                Style="{StaticResource SubHeadline}"
+                HorizontalOptions="Center"
+                TextColor="DarkGreen" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

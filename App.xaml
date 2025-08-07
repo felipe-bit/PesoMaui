@@ -1,0 +1,15 @@
+﻿<Application
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="PesoMaui.App">
+    <Application.Resources>
+        <Style x:Key="Headline" TargetType="Label">
+            <Setter Property="FontSize" Value="28"/>
+            <Setter Property="FontAttributes" Value="Bold"/>
+        </Style>
+        <Style x:Key="SubHeadline" TargetType="Label">
+            <Setter Property="FontSize" Value="20"/>
+            <Setter Property="FontAttributes" Value="None"/>
+        </Style>
+    </Application.Resources>
+</Application>
